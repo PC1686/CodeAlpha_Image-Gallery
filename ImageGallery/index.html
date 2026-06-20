@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="app.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-camera"></i></span>
+        Image<span>Gallery</span>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="#home" class="nav-link active" data-section="home">Home</a>
+        </li>
+        <li>
+          <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        </li>
+        <li>
+          <a href="#about" class="nav-link" data-section="about">About</a>
+        </li>
+        <li>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="home" class="page hero">
+        <div class="hero-content">
+          <h1>Image Gallery</h1>
+          <p>Explore Beautiful Moments Captured Around the World</p>
+
+          <div class="divider">
+            <span></span>
+            <i class="fa-solid fa-camera"></i>
+            <span></span>
+          </div>
+
+          <button class="btn btn-primary" data-section="gallery">
+            Explore Gallery <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <section id="gallery" class="page gallery-page">
+        <div class="gallery-header">
+          <h1>Image Gallery</h1>
+          <p>Browse curated photos by category</p>
+
+          <div class="divider">
+            <span></span>
+            <i class="fa-solid fa-camera"></i>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Image categories">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="travel">Travel</button>
+          <button class="filter-btn" data-filter="food">Food</button>
+          <button class="filter-btn" data-filter="fitness">Fitness</button>
+          <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section id="about" class="page about-page">
+        <div class="section-card">
+          <h1>About Us</h1>
+          <div class="divider">
+            <span></span>
+            <i class="fa-solid fa-camera"></i>
+            <span></span>
+          </div>
+          <p>
+            Image Gallery is a curated collection of stunning photography from
+            nature, travel, food, fitness, and wildlife. Built with HTML, CSS,
+            and JavaScript, it showcases responsive design, smooth transitions,
+            category filters, and an interactive lightbox experience.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">18+</span>
+              <span class="stat-label">Photos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5</span>
+              <span class="stat-label">Categories</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Responsive</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="page contact-page">
+        <div class="section-card">
+          <h1>Contact</h1>
+          <div class="divider">
+            <span></span>
+            <i class="fa-solid fa-envelope"></i>
+            <span></span>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImage" />
+        <div class="lightbox-caption">
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxCategory"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
