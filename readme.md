@@ -90,7 +90,7 @@ The website is fully responsive and optimized for:
 
 ## 👨‍💻 Author
 
-**Atharv Barage**
+**Prem Chougule**
 
 B.Tech AIML Student
 D. Y. Patil College of Engineering
